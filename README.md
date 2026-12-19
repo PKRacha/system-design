@@ -87,3 +87,8 @@ Check out the detailed guides inside our **[Basics Directory](./basics/)**:
 - Caching strategy using Redis and LRU cache eviction
 - Partitioning DynamoDB data to avoid hot partition issues
 
+### 🛡️ [8. Governed User Data & AI Readiness](./basics/07_governed_user_data_ai_readiness.md)
+*How large systems govern user data so AI agents can use it safely.*
+- Catalog, lineage and metadata as an API
+- Consent and purpose travel with the data
+- Quality gates and real-time serving without leaking
